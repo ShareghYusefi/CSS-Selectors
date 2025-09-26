@@ -1,0 +1,26 @@
+/* 
+    syntax:
+    tag { property: value }
+*/
+
+/* Element selector (tag name): selects all h4 tags */
+h4 {
+  color: greenyellow;
+}
+
+/* ID Selector(#): selecting a specific element by its id */
+#para1 {
+  color: blueviolet;
+}
+
+/* Class selector (.): selecting all elements which have the specified class name
+        We can name a class anything within the element class attribute
+      */
+.sub-heading {
+  background-color: antiquewhite;
+}
+
+.sub-heading-font {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
