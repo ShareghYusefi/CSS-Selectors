@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Selectors</title>
+    <!-- 2: Internal styling: define rules that apply to entire page for selected tags -->
+    <style>
+      /* 
+        syntax:
+        tag { property: value }
+      */
+
+      /* Element selector (tag name): selects all h4 tags */
+      h4 {
+        color: greenyellow;
+      }
+
+      /* ID Selector(#): selecting a specific element by its id */
+      #para1 {
+        color: blueviolet;
+      }
+
+      /* Class selector (.): selecting all elements which have the specified class name
+        We can name a class anything within the element class attribute
+      */
+      .sub-heading {
+        background-color: antiquewhite;
+      }
+
+      .sub-heading-font {
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1: Inline Styling: define styles within a tag using style attribute -->
+    <h1 style="color: blue">CSS Selectors</h1>
+    <h3 class="sub-heading">What is CSS?</h3>
+    <p id="para1" class="sub-heading-font">
+      CSS stands for Cascading Style Sheets. CSS can be used to style webpages
+      with color, font, positioning, spacing, sizing, decoration, and
+      transitions.
+    </p>
+    <p class="sub-heading">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. At, laudantium.
+      Consequuntur nisi fugit, perspiciatis veniam voluptas voluptatibus,
+      possimus quo iure quidem adipisci nostrum cumque beatae sit, dolorem
+      cupiditate accusantium vitae!
+    </p>
+    <h3 class="sub-heading sub-heading-font">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae,
+      quae.
+    </h3>
+    <h4>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+      repudiandae, magni laudantium dolore rerum veritatis.
+    </h4>
+    <h4>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, aperiam
+      laudantium libero quaerat odit illo.
+    </h4>
+  </body>
+</html>
